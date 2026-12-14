@@ -17,7 +17,6 @@ Needs Claude Code and `jq`.
 ```bash
 git clone https://github.com/hasalaonline/claude-env-guard
 cd claude-env-guard
-chmod +x .claude/hooks/*.sh scripts/*.sh
 ./scripts/test-hook.sh     # pipes sample tool calls into the hook
 ./scripts/gotchas.sh       # commands that still get through
 claude                     # then type /hooks to see the hook loaded
